@@ -12,4 +12,4 @@ Behavioral data scientist focused on marketing measurement and experimentationâ€
 
 ## Contact
 - LinkedIn: [*(linkedin.com/annecorinne)*](https://www.linkedin.com/in/annecorinne/)
-- Email: *(add email)*
+
